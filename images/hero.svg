@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Rose caring for an older adult at home</title>
+  <desc id="desc">Warm illustration of a caregiver keeping company with an elderly woman seated at home in soft Arizona light.</desc>
+  <!-- room -->
+  <rect width="1200" height="675" fill="#f3ecdd"/>
+  <rect x="0" y="470" width="1200" height="205" fill="#e2d3b8"/>
+  <!-- window with desert light -->
+  <rect x="770" y="70" width="360" height="330" rx="14" fill="#fdf6e3" stroke="#c9b48a" stroke-width="10"/>
+  <circle cx="1020" cy="150" r="42" fill="#e8b25a"/>
+  <path d="M770 400 L900 215 L985 330 L1040 255 L1130 400 Z" fill="#c99a63"/>
+  <rect x="770" y="365" width="360" height="35" fill="#c9b48a"/>
+  <!-- armchair -->
+  <rect x="400" y="310" width="330" height="240" rx="42" fill="#7d9b8a"/>
+  <rect x="345" y="380" width="95" height="215" rx="38" fill="#6d8a79"/>
+  <rect x="690" y="380" width="95" height="215" rx="38" fill="#6d8a79"/>
+  <rect x="425" y="490" width="280" height="80" rx="28" fill="#8fae9e"/>
+  <!-- elderly woman seated -->
+  <circle cx="555" cy="310" r="52" fill="#f2c9a4"/>
+  <path d="M503 305 a52 52 0 0 1 104 0 l0 14 -104 0 Z" fill="#e8e2d5"/>
+  <circle cx="538" cy="315" r="5" fill="#4a3a2a"/>
+  <circle cx="572" cy="315" r="5" fill="#4a3a2a"/>
+  <path d="M540 338 q15 12 30 0" fill="none" stroke="#4a3a2a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M490 380 q65 -28 130 0 l22 130 -58 0 -28 -78 -28 78 -58 0 Z" fill="#c97e5a"/>
+  <path d="M585 415 q55 35 82 78" fill="none" stroke="#f2c9a4" stroke-width="26" stroke-linecap="round"/>
+  <rect x="520" y="520" width="34" height="85" rx="15" fill="#5b6b82"/>
+  <rect x="578" y="520" width="34" height="85" rx="15" fill="#5b6b82"/>
+  <!-- caregiver standing, holding her hand -->
+  <circle cx="795" cy="215" r="50" fill="#e8b48c"/>
+  <path d="M745 210 a50 50 0 0 1 100 0 l0 26 -100 0 Z" fill="#6b4a2f"/>
+  <circle cx="778" cy="220" r="5" fill="#3a2a1a"/>
+  <circle cx="810" cy="220" r="5" fill="#3a2a1a"/>
+  <path d="M782 242 q14 10 28 0" fill="none" stroke="#3a2a1a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M740 285 q55 -22 110 0 l26 215 -62 0 -19 -150 -19 150 -62 0 Z" fill="#3f6353"/>
+  <path d="M750 310 q-45 80 -68 130" fill="none" stroke="#3f6353" stroke-width="30" stroke-linecap="round"/>
+  <path d="M752 302 q-52 78 -82 118" fill="none" stroke="#e8b48c" stroke-width="22" stroke-linecap="round"/>
+  <rect x="730" y="510" width="32" height="95" rx="14" fill="#4a5568"/>
+  <rect x="815" y="510" width="32" height="95" rx="14" fill="#4a5568"/>
+  <!-- plant -->
+  <path d="M180 560 q10 -90 -30 -140 M190 560 q45 -95 10 -165 M200 560 q80 -70 70 -140" fill="none" stroke="#7d9b8a" stroke-width="14" stroke-linecap="round"/>
+  <rect x="155" y="555" width="85" height="70" rx="10" fill="#b4714e"/>
+  <!-- soft caption bar -->
+  <rect x="0" y="640" width="1200" height="35" fill="#2f4f42" opacity="0.85"/>
+</svg>
