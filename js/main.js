@@ -1,20 +1,20 @@
 /* ============================================================
    FREEDOM HOMECARE — site behaviour + request form
    ============================================================
-   Rose's email is set below (OWNER_EMAIL). The form submits
+   The owner's email is set below (OWNER_EMAIL). The form submits
    via FormSubmit.co (no account / key needed — see README.md)
-   and Rose receives an email for every request, with the
+   and the owner receives an email for every request, with the
    visitor's name, phone, and email so she can reply.
 
    First submission triggers a one-time activation email from
-   FormSubmit that Rose must click to confirm.
+   FormSubmit that the owner must click to confirm.
 
    Safety nets: every lead is also saved in the visitor's
    browser (localStorage), and if the email service is ever
    unreachable the visitor is offered a pre-filled email
    instead — so a lead is never silently lost.
    ============================================================ */
-const OWNER_EMAIL = "freedomhomecareaz@gmail.com"; // Rose's inbox — form submissions are emailed here
+const OWNER_EMAIL = "freedomhomecareaz@gmail.com"; // Owner's inbox — form submissions are emailed here
 
 const FORM_SUBJECT = "New care request — Freedom Homecare website";
 
@@ -49,7 +49,7 @@ if (form) {
   const progressLabel = document.getElementById("progressLabel");
   const successBox = document.getElementById("formSuccess");
   const successActions = document.getElementById("formSuccessActions");
-  const stepTitles = ["Who needs care?", "A little more detail", "How can Rose reach you?"];
+  const stepTitles = ["Who needs care?", "A little more detail", "How can we reach you?"];
 
   let currentStep = 1;
 
@@ -136,10 +136,10 @@ if (form) {
 
       const contactPref = stepEl.querySelector('input[name="contactPref"]:checked');
       const firstPref = stepEl.querySelector('input[name="contactPref"]');
-      if (!contactPref) { setError(firstPref, "Please choose how Rose should contact you."); valid = false; }
+      if (!contactPref) { setError(firstPref, "Please choose how we should contact you."); valid = false; }
 
       const consent = stepEl.querySelector("#consent");
-      if (!consent.checked) { setError(consent, "Please agree so Rose can contact you about care."); valid = false; }
+      if (!consent.checked) { setError(consent, "Please agree so we can contact you about care."); valid = false; }
     }
 
     if (!valid) {
@@ -210,7 +210,7 @@ if (form) {
     successActions.innerHTML = "";
 
     if (!OWNER_EMAIL) {
-      // Temporary path while Rose's email doesn't exist yet:
+      // Temporary path while no email is configured:
       // offer the visitor a pre-filled email they can send,
       // addressed to OWNER_EMAIL once it's set.
       const mailto = document.createElement("a");
@@ -270,13 +270,13 @@ if (form) {
         return;
       } finally {
         submitBtn.disabled = false;
-        submitBtn.textContent = "Send Request to Rose";
+        submitBtn.textContent = "Send Request";
       }
     }
 
     // No email configured yet — show success with the email-app fallback.
     submitBtn.disabled = false;
-    submitBtn.textContent = "Send Request to Rose";
+    submitBtn.textContent = "Send Request";
     showSuccess(lead);
   });
 

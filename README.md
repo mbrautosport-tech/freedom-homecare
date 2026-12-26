@@ -1,7 +1,7 @@
 # Freedom Homecare — Website
 
-A simple, tasteful static website for **Freedom Homecare**, owned and operated by
-Rose in Prescott, Arizona. It provides hospice support and daily living assistance
+A simple, tasteful static website for **Freedom Homecare**, owned and operated in
+Prescott, Arizona. It provides hospice support and daily living assistance
 for elderly adults and others who need that kind of care.
 
 **No build step.** Plain HTML, CSS, and JavaScript — anyone can open, edit, and
@@ -29,9 +29,9 @@ The "Request Care" form is a guided 3-step form:
 2. **Details** — their situation, preferred schedule, budget range, how they heard about us
 3. **Contact info** — name, relationship, phone, email, preferred contact method
 
-### Rose's email: already set
+### Owner email: already set
 
-Form submissions email Rose at **freedomhomecareaz@gmail.com** using
+Form submissions email the owner at **freedomhomecareaz@gmail.com** using
 [FormSubmit.co](https://formsubmit.co) — free, no account or key. The address
 lives in **one place**, at the top of `js/main.js`:
 
@@ -40,7 +40,7 @@ const OWNER_EMAIL = "freedomhomecareaz@gmail.com";
 ```
 
 **One-time activation still needed:** submit one test request from the live
-site. FormSubmit will email that inbox an activation link — Rose clicks it
+site. FormSubmit will email that inbox an activation link — the owner clicks it
 once to confirm, and from then on every form submission arrives in her inbox,
 including the visitor's name, phone, and email so she can reply directly.
 
@@ -86,6 +86,6 @@ git add . && git commit -m "Describe your change" && git push
 
 - Keep the site simple and fast: no frameworks, no build tools.
 - Don't publish phone numbers, emails, licence numbers, or credentials that
-  haven't been confirmed by Rose.
+  haven't been confirmed by the owner.
 - Test the form after any change to `js/main.js` (walk through all 3 steps,
   and submit with `OWNER_EMAIL` set to a test inbox).
